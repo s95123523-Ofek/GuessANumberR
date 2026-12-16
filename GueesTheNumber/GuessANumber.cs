@@ -18,6 +18,7 @@ namespace GueesTheNumber
         public GuessANumber()
         {
             InitializeComponent();
+            Text.Focus();
         }
 
         private void btnClick_Click(object sender, EventArgs e)
@@ -44,6 +45,8 @@ namespace GueesTheNumber
                 Guesses++;
                 rtxtLog.AppendText($"your guess is  {guess} \n");
             }
+            Text.Text = "";
+            Text.Focus();
         }
     }
 }
